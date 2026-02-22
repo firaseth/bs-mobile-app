@@ -1,0 +1,33 @@
+🚀 B&S Mobile App - Quick Installation
+
+STEP 1: Install Node.js
+   Visit: https://nodejs.org
+   Download: LTS version (green button)
+   Install: Run installer, click Next through all steps
+
+STEP 2: Open Terminal/Command Prompt
+   Windows: Search "cmd"
+   Mac: Search "Terminal"
+
+STEP 3: Navigate to this folder
+   cd Desktop/BSApp-Complete
+
+STEP 4: Install packages
+   npm install
+
+STEP 5: Start the app
+   npx expo start
+
+STEP 6: Install Expo Go on phone
+   iPhone: App Store → "Expo Go"
+   Android: Play Store → "Expo Go"
+
+STEP 7: Scan QR code
+   iPhone: Camera app → scan QR → tap notification
+   Android: Expo Go app → Scan QR Code
+
+DONE! Your app is running!
+
+For detailed instructions, open START-HERE.md
+
+Need help? Check the docs/ folder for complete guides.
